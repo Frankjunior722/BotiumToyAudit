@@ -139,3 +139,7 @@ This section answers the question:
 ## Recommendation
 
 The company should establish disaster recovery plans and create backups of all perceived critical data to avoid or minimize disruptions of business continuity in the event of cyberattacks or other security incidents. It should also implement the principle of separation of duties to reduce the chances of illegal and fraudulent activities. Regular monitoring and maintenance of legacy systems should be conducted according to a defined schedule to detect and address potential vulnerabilities. Additionally, the organization's password policy should mandate complex passwords requirements and, implement password management system. Access to data should be restricted to authorized persons only, with permissions granted based on the principle of least privilege to enhance security and protect sensitive information. Botium Toys company should implement encryption of data and asset to improve confidentiality. Assets also need to be properly classified within the company to help spot additional controls that may need to be implemented to improve their security posture.
+
+
+
+[⬅️ Back to Profile](https://github.com/Frankjunior722/Frankjunior722)
